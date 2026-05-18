@@ -3,6 +3,6 @@
 using namespace Facultate;
 int main()
 {
-	Student s1("Bejenariu", "Codrin", 'G', 21, 70321, "Colegiul National Garabet Ibraileanu", 12);
+	Student s1("Bej", "Codrin", 'G', 21, 70000, "Colegiul National Garabet Ibraileanu", 12);
 	s1.afisare_detalii();
 }
